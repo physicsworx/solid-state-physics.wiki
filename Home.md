@@ -6,10 +6,10 @@ Computational Resources<br>
 [Py-DFT](https://github.com/tjz21/DFT_PIB_Code)<br>
 [TinyDFT](https://github.com/theochem/tinydft)<br>
 [Py-SCF](https://pyscf.org/user/dft.html)<br>
-[Photonic Crystals]()<br>
+[Photonic Crystals - GYPTIS](https://gyptis.gitlab.io/)<br>
 [SysNumSes - Semiconductor Devices](https://github.com/pabele/synumses)<br>
 [Device modeling Toolkit](https://dmt-development.gitlab.io/dmt-core/index.html)<br>
 [DEVSIM-TCAD](https://devsim.org/index.html)<br>
 [Py-ChemShell](https://chemshell.org/static_files/py-chemshell/tutorial/build/html/index.html)<br>
 * [Modeling MgO surface](https://pyscf.org/user/dft.html)<br>
-*[Modeling Zeolites](https://chemshell.org/static_files/py-chemshell/tutorial/build/html/zeol_covalent/index.html)<br>
+* [Modeling Zeolites](https://chemshell.org/static_files/py-chemshell/tutorial/build/html/zeol_covalent/index.html)<br>
