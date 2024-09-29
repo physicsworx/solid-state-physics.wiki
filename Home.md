@@ -5,4 +5,5 @@ References<br>
 Computational Resources<br>
 [Py-DFT](https://github.com/tjz21/DFT_PIB_Code)<br>
 [TinyDFT](https://github.com/theochem/tinydft)<br>
+[SysNumSes - Semiconductor Devices](https://github.com/pabele/synumses)<>
 
