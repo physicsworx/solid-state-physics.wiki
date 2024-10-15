@@ -4,6 +4,7 @@ References<br>
 [Photonic Crystals: Molding the flow of light](http://ab-initio.mit.edu/book/)<br>
 
 Computational Resources<br>
+[Pybinding](https://docs.pybinding.site/en/stable/)<br>
 [Py-DFT](https://github.com/tjz21/DFT_PIB_Code)<br>
 [TinyDFT](https://github.com/theochem/tinydft)<br>
 [Py-SCF](https://pyscf.org/user/dft.html)<br>
