@@ -5,6 +5,7 @@ References<br>
 [Xray diffraction selection rules](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Solid_State_Chemistry/06%3A_Recitations/6.16%3A_X-ray_Diffraction_and_Selection_Rules)
 
 Computational Resources<br>
+[Crystal structure](https://lampz.tugraz.at/~hadley/ss1/crystalstructure/structures/bcc/bcc.php)<br>
 [Pybinding](https://docs.pybinding.site/en/stable/)<br>
 [Py-DFT](https://github.com/tjz21/DFT_PIB_Code)<br>
 [TinyDFT](https://github.com/theochem/tinydft)<br>
