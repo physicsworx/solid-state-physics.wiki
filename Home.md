@@ -2,7 +2,9 @@ References<br>
 [Open Solid State Physics Notes](https://solidstate.quantumtinkerer.tudelft.nl/)<br>
 [Opening the Density Functional Theory Black Box: A Collection of Pedagogic Jupyter Notebooks](https://pubs.acs.org/doi/10.1021/acs.jchemed.3c00535)<br>
 [Photonic Crystals: Molding the flow of light](http://ab-initio.mit.edu/book/)<br>
-[Xray diffraction selection rules](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Solid_State_Chemistry/06%3A_Recitations/6.16%3A_X-ray_Diffraction_and_Selection_Rules)
+[Xray diffraction selection rules](https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Introduction_to_Solid_State_Chemistry/06%3A_Recitations/6.16%3A_X-ray_Diffraction_and_Selection_Rules)<br>
+[Optical Gaps of Ionic Materials](https://pubs.acs.org/doi/10.1021/acs.jctc.4c00819?fbclid=IwY2xjawGe8BNleHRuA2FlbQIxMAABHQk_N-OF00t5kPnDvEbcUxHKFwy2GWYxMZFyWaiMpklEGGV1m59ciT-1jg_aem_YNhMIiB8_Yv3rJ3d4g0zDQ)<br>
+
 
 Computational Resources<br>
 [Crystal structure](https://lampz.tugraz.at/~hadley/ss1/crystalstructure/structures/bcc/bcc.php)<br>
