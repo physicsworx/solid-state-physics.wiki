@@ -16,10 +16,11 @@ Computational Resources<br>
 [SysNumSes - Semiconductor Devices](https://github.com/pabele/synumses)<br>
 [Device modeling Toolkit](https://dmt-development.gitlab.io/dmt-core/index.html)<br>
 [DEVSIM-TCAD](https://devsim.org/index.html)<br>
+[Turbomole - Riper Tools](https://ripertools.turbomole.org/)<br>
 [Py-ChemShell](https://chemshell.org/static_files/py-chemshell/tutorial/build/html/index.html)<br>
 * [Modeling MgO surface](https://pyscf.org/user/dft.html)<br>
 * [Modeling Zeolites](https://chemshell.org/static_files/py-chemshell/tutorial/build/html/zeol_covalent/index.html)<br>
-[Turbomole - Riper Tools](https://ripertools.turbomole.org/)<>
+
 
 ### Feature articles<br>
 [Why "many" is displacing "small" as the hottest frontier in physics](https://www.linkedin.com/pulse/why-many-displacing-small-hottest-frontier-physics-quanta-magazine-s1y0c/)<br>
