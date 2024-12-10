@@ -11,6 +11,7 @@ Computational Resources<br>
 [Pybinding](https://docs.pybinding.site/en/stable/)<br>
 [Py-DFT](https://github.com/tjz21/DFT_PIB_Code)<br>
 [TinyDFT](https://github.com/theochem/tinydft)<br>
+[DFTB+ Python Interface](https://dftbplus-recipes.readthedocs.io/en/latest/interfaces/pyapi/pyapi.html)<br>
 [Py-SCF](https://pyscf.org/user/dft.html)<br>
 [Photonic Crystals - GYPTIS](https://gyptis.gitlab.io/)<br>
 [SysNumSes - Semiconductor Devices](https://github.com/pabele/synumses)<br>
