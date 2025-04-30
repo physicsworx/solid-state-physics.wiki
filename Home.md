@@ -21,6 +21,7 @@ Computational Resources<br>
 [Py-ChemShell](https://chemshell.org/static_files/py-chemshell/tutorial/build/html/index.html)<br>
 * [Modeling MgO surface](https://pyscf.org/user/dft.html)<br>
 * [Modeling Zeolites](https://chemshell.org/static_files/py-chemshell/tutorial/build/html/zeol_covalent/index.html)<br>
+*[GPAW Tutorials](https://youtu.be/b2PYEO63Xs8?si=caQomFGK2j0cIaA4)<br>
 
 
 ### Feature articles<br>
