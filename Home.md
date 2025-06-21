@@ -1,3 +1,8 @@
+## Course Materials
+* [Solid‑State Physics at Aalto University](https://mycourses.aalto.fi/course/view.php?id=38577#section-0)<br>
+* [Interactive Notebooks in Condensed Matter Physics](https://github.com/SanliFaez/MoreIsDifferent/tree/master/Notebooks2018)<br>
+* [Solid state physics on github](https://github.com/topics/solid-state-physics?l=python&o=asc&s=stars)<br>
+
 References<br>
 [Open Solid State Physics Notes](https://solidstate.quantumtinkerer.tudelft.nl/)<br>
 [Jupyter notenooks for Solid State Physics](https://tbc-python.fossee.in/book-details/154/)<br>
