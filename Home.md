@@ -14,6 +14,7 @@ References<br>
 
 Computational Resources<br>
 [Crystal structure](https://lampz.tugraz.at/~hadley/ss1/crystalstructure/structures/bcc/bcc.php)<br>
+[Pyqula - library to compute properties of quantum systems](https://github.com/joselado/pyqula/tree/master)<br>
 [Pybinding](https://docs.pybinding.site/en/stable/)<br>
 [Py-DFT](https://github.com/tjz21/DFT_PIB_Code)<br>
 [TinyDFT](https://github.com/theochem/tinydft)<br>
